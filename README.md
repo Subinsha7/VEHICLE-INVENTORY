@@ -55,20 +55,20 @@ curl -X POST http://127.0.0.1:8000/api/vehicles/ \
 
 # vehicle endpoints
 
- GET -->   `/api/vehicles/`          --> List all vehicles
- POST -->   `/api/vehicles/`         --> Add a new vehicle
- GET  -->   `/api/vehicles/<id>/`    --> Vehicle details     |
- PUT  -->   `/api/vehicles/<id>/`    --> Update a vehicle     |
- DELETE --> `/api/vehicles/<id>/`  --> Delete a vehicle
+ GET -->   `/api/vehicles/`          --> List all vehicles,
+ POST -->   `/api/vehicles/`         --> Add a new vehicle,
+ GET  -->   `/api/vehicles/<id>/`    --> Vehicle details,     
+ PUT  -->   `/api/vehicles/<id>/`    --> Update a vehicle,     
+ DELETE --> `/api/vehicles/<id>/`  --> Delete a vehicle,
 
 
 
 # booking endpoints
 
 
-GET  --> `/api/bookings/`       --> List all bookings   
-POST --> `/api/bookings/`       --> Create a booking    
-GET  -->  `/api/bookings/<id>/` --> Booking details
+GET  --> `/api/bookings/`       --> List all bookings,   
+POST --> `/api/bookings/`       --> Create a booking,    
+GET  -->  `/api/bookings/<id>/` --> Booking details,
 
 
 
