@@ -80,7 +80,7 @@ GET  -->  `/api/bookings/<id>/` --> Booking details,
 
 ```json
 {
-  "vehicle": 1,
+  "vehicle_id": 11,
   "customer_name": "John",
   "customer_phone": "9876543210",
   "start_date": "2026-08-05",
